@@ -1,0 +1,37 @@
+
+:root{
+  --bg:#0b0d0f;
+  --card:#12161a;
+  --muted:#aab4c0;
+  --text:#e6eef7;
+  --accent:#47b2ff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',sans-serif;background:var(--bg);color:var(--text)}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.header{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 0}
+.brand{font-weight:800;font-size:28px;letter-spacing:.5px}
+.search{flex:1;max-width:520px}
+.search input{width:100%;padding:12px 14px;border-radius:14px;border:1px solid #22303c;background:#0f141a;color:var(--text);outline:none}
+.nav a{padding:10px 14px;border-radius:12px;background:#0f141a;border:1px solid #22303c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid #1e2a36;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.card .p{padding:14px}
+.price{font-weight:700}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#0f1b24;border:1px solid #203240;color:#9ad0ff;font-size:12px;margin-right:6px}
+.footer{margin-top:40px;padding:28px 0;border-top:1px solid #1e2a36;color:var(--muted);font-size:14px}
+.btn{display:inline-block;padding:10px 14px;border-radius:12px;border:1px solid #22303c;background:#0f141a;color:var(--text);cursor:pointer}
+.btn.primary{background:linear-gradient(180deg,#1b88ff,#176de0);border-color:#1a6ee0}
+.flex{display:flex;gap:12px;align-items:center}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+fieldset{border:1px solid #22303c;border-radius:14px;padding:16px}
+legend{padding:0 8px;color:#9ad0ff}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px;border-bottom:1px solid #22303c}
+input,select,textarea{background:#0f141a;border:1px solid #22303c;color:var(--text);padding:10px;border-radius:12px;width:100%}
+label{font-size:14px;color:#c7d3df}
+hr{border:none;border-top:1px solid #22303c}
+.alert{padding:12px;border:1px solid #204a2d;background:#0f1a14;border-radius:12px;color:#a7e7b8}
+.success{border-color:#1f5c2a;background:#0f1a14}

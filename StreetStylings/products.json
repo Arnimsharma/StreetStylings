@@ -1,0 +1,44 @@
+[
+    {
+        "name": "Classic Crew Tee",
+        "description": "Classic Crew Tee made with premium cotton blend. Soft, breathable and durable for everyday wear.",
+        "price_cents": 79900,
+        "image": "assets/images/product_1.jpg",
+        "images": [
+            "assets/images/product_1.jpg",
+            "assets/images/product_1_alt1.jpg",
+            "assets/images/product_1_alt2.jpg"
+        ],
+        "sizes": ["S", "M", "L", "XL", "XXL"],
+        "colors": ["Black", "White", "Navy", "Grey", "Maroon"],
+        "categories": ["men", "trending"]
+    },
+    {
+        "name": "V-Neck Slim Fit",
+        "description": "Stylish V-Neck T-Shirt with a slim fit design, perfect for casual outings.",
+        "price_cents": 84900,
+        "image": "assets/images/product_2.jpg",
+        "images": [
+            "assets/images/product_2.jpg",
+            "assets/images/product_2_alt1.jpg",
+            "assets/images/product_2_alt2.jpg"
+        ],
+        "sizes": ["S", "M", "L", "XL"],
+        "colors": ["White", "Black", "Red"],
+        "categories": ["women", "trending"]
+    },
+    {
+        "name": "Graphic Print Tee",
+        "description": "Bold graphic print T-Shirt for kids, made with soft cotton.",
+        "price_cents": 59900,
+        "image": "assets/images/product_3.jpg",
+        "images": [
+            "assets/images/product_3.jpg",
+            "assets/images/product_3_alt1.jpg",
+            "assets/images/product_3_alt2.jpg"
+        ],
+        "sizes": ["XS", "S", "M"],
+        "colors": ["Blue", "Yellow", "Green"],
+        "categories": ["kids"]
+    }
+]
